@@ -1,0 +1,11 @@
+
+Retail Sales Analysis Report
+
+Key Insights:
+- Identified top-selling products
+- Monthly sales trends observed
+- Country-wise sales comparison completed
+
+Recommendations:
+- Focus marketing on high-performing products
+- Improve sales strategy in low-performing countries
